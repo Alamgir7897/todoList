@@ -1,0 +1,85 @@
+body {
+  background: black;
+}
+
+.heading {
+  color: white;
+  text-align: center;
+}
+
+form {
+  width: 1170px;
+  display: flex;
+  margin: auto;
+  gap: 10px;
+}
+
+form input {
+  flex-basis: 80%;
+  height: 40px;
+  background: blanchedalmond;
+}
+
+form button {
+  flex-basis: 20%;
+  background: blanchedalmond;
+}
+
+.outerDiv {
+  width: 1170px;
+  margin: auto;
+}
+
+.outerDiv ul {
+  margin: 0;
+  margin-top: 50px;
+  padding: 0;
+  list-style: none;
+}
+
+.outerDiv ul li {
+  color: white;
+  text-align: left;
+  padding: 10px;
+  font-size: 25px;
+  margin-bottom: 20px;
+  position: relative;
+  background: cornflowerblue
+}
+
+.outerDiv ul li span {
+  right: 20px;
+  cursor: pointer;
+  position: absolute;
+}
+
+.completeTodo {
+  color: red !important;
+  text-decoration: line-through;
+  background-color: yellow !important;
+}
+
+@media (max-width: 600px) {
+
+  form {
+    flex-direction: column;
+  }
+
+  form input{
+    width: 100%;
+    padding: 20px;
+    height: 100px;
+  }
+
+  form button {
+    width: 100%;
+    height: 100px;
+    padding: 20px;
+  }
+
+  .outerDiv ul li {
+    font-size: 20px;
+    padding: 15px;
+  }
+
+}
